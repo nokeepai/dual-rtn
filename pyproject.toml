@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dual-rtn"
+version = "0.2.0"
+description = "Sign-Damped Rank-k Lagrangian Dual-RTN for fixed-scale 4-bit MXFP4 and FP8 weight projection and low-rank delta fold-in."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "nokeep labs", email = "labs@nokeep.ai"}
+]
+keywords = [
+  "mxfp4",
+  "fp8",
+  "quantization",
+  "abliteration",
+  "mechanistic-interpretability",
+  "moe",
+  "deepseek",
+  "weight-editing"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["torch>=2.3"]
+
+[project.urls]
+Homepage = "https://nokeep.ai/labs/models/deepseek-v41-1214-unbound/"
+Paper = "https://nokeep.ai/labs/papers/deepseek-v41-1214-unbound.pdf"
+HuggingFace = "https://huggingface.co/nokeepai/DeepSeek-V4.1-Flash-1214-Unbound"
+Blog = "https://nokeep.ai/blog/deepseek-v41-1214-unbound"
+
+[tool.setuptools.packages.find]
+include = ["dual_rtn*"]

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use Sign-Damped Dual-RTN or findings from Four-Bit Surgery in your research or software, please cite it as below."
+title: "Dual-RTN: Fixed-Scale 4-Bit MXFP4 and FP8 Weight Projection Solver (Four-Bit Surgery)"
+type: software
+authors:
+  - name: "nokeep labs"
+    website: "https://nokeep.ai/labs/"
+date-released: "2026-12-16"
+version: "0.2.0"
+license: MIT
+doi: "10.57967/hf/12482"
+repository-code: "https://github.com/nokeepai/dual-rtn"
+url: "https://huggingface.co/nokeepai/DeepSeek-V4.1-Flash-1214-Unbound"
+preferred-citation:
+  type: report
+  title: "Four-Bit Surgery: Unbinding a 550B Frontier MoE"
+  authors:
+    - name: "nokeep labs"
+  institution:
+    name: "nokeep"
+  year: 2026
+  month: 12
+  doi: "10.57967/hf/12482"
+  url: "https://nokeep.ai/labs/papers/deepseek-v41-1214-unbound.pdf"
