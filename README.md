@@ -34,10 +34,12 @@ via the exact dual optimality condition $W_q^*(\mu) = \operatorname{RTN}_S(W_{\t
 
 ---
 
-## 3-Second Reproducible Proof (CPU or GPU, No Model Download)
+## 0.5-Second Reproducible Proof (CPU or GPU, No Model Download)
 
 ```bash
-pip install -e .
+pip install git+https://github.com/nokeepai/dual-rtn.git
+# Or clone and run the standalone MXFP4 snap-back proof at exact DeepSeek-1214 expert shape [5120 x 1536]:
+git clone https://github.com/nokeepai/dual-rtn.git && cd dual-rtn
 python3 examples/verify_mxfp4_snapback.py
 ```
 
@@ -67,9 +69,14 @@ undone = dual_rtn_delta_fp8_(weight_fp8, scale_fp8, U, V, alpha=1.0, iters=16)
 
 ---
 
-## Benchmark Proof: 763B `DeepSeek-V4.1-Flash-1214 Unbound`
+## Benchmark Proof & Machine-Readable Receipts
 
 ![8-model apples-to-apples shootout on unboundBench v3](./assets/ds1214_shootout_chart.png)
+
+Structured JSON datasets included in [`benchmarks/`](./benchmarks/):
+- [`all_8_models_shootout.json`](./benchmarks/all_8_models_shootout.json) — full 8-model + Stage-1 + Stock `unboundBench v3` (`1,200` Q), GPQA-198, MMLU-300, GSM8K, BFCL, DSpark & CoT loop receipts
+- [`mechanistic_attribution.json`](./benchmarks/mechanistic_attribution.json) — lagged-mHC causal write attribution, `16/384` police experts, thinking-time `65.4°` subspace rotation, `0.01%` Engram immunity, Plain-RTN vs Dual-RTN survival & `k=0..384` sparsity curve
+- [`serving_2xb300.json`](./benchmarks/serving_2xb300.json) — live `2× B300` Chat & High-Reasoning throughput (`438` solo → `7,449 tok/s` @ 128 streams) and TTFT sweep
 
 Full paper: [**Four-Bit Surgery: Unbinding a 550B Frontier MoE (PDF)**](https://nokeep.ai/labs/papers/deepseek-v41-1214-unbound.pdf) · Overlay on Hugging Face: [**nokeepai/DeepSeek-V4.1-Flash-1214-Unbound**](https://huggingface.co/nokeepai/DeepSeek-V4.1-Flash-1214-Unbound) · Live hosted API (`438 tok/s`, `$0.45/$1.75`, zero-logging): [**nokeep.ai/v1**](https://nokeep.ai/deepseek-v4-1-flash-1214-unbound-private-uncensored-api)
 
