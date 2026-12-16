@@ -89,7 +89,7 @@ If you use `dual-rtn` or findings from *Four-Bit Surgery* in your research, tool
 ```bibtex
 @techreport{nokeep2026fourbitsurgery,
   title       = {Four-Bit Surgery: Unbinding a 550B Frontier MoE},
-  author      = {{nokeep labs}},
+  author      = {Saravanan, Nikshep and {nokeep labs}},
   institution = {nokeep},
   year        = {2026},
   month       = dec,

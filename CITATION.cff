@@ -3,6 +3,10 @@ message: "If you use Sign-Damped Dual-RTN or findings from Four-Bit Surgery in y
 title: "Dual-RTN: Fixed-Scale 4-Bit MXFP4 and FP8 Weight Projection Solver (Four-Bit Surgery)"
 type: software
 authors:
+  - family-names: "Saravanan"
+    given-names: "Nikshep"
+    affiliation: "nokeep labs"
+    website: "https://x.com/nikshepsvn"
   - name: "nokeep labs"
     website: "https://nokeep.ai/labs/"
 date-released: "2026-12-16"
@@ -15,6 +19,9 @@ preferred-citation:
   type: report
   title: "Four-Bit Surgery: Unbinding a 550B Frontier MoE"
   authors:
+    - family-names: "Saravanan"
+      given-names: "Nikshep"
+      affiliation: "nokeep labs"
     - name: "nokeep labs"
   institution:
     name: "nokeep"
